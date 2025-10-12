@@ -19,7 +19,7 @@ class TestOrderPage:
         main_page = MainPage(driver)
         driver.get(TestUrl.MAIN_URL)
         main_page.accept_cookie()
-        main_page.created_order(button)
+        main_page.click_to_element(button)
         order_page = OrderPage(driver)
         order_page.fill_form_about_info_client(
             name=info_client['name'],

@@ -27,10 +27,6 @@ class MainPage(BasePage):
     def click_for_order_button_down(self):
         return self.click_to_element(MainPageLocators.order_button_down)
 
-    # Создание заказа
-    def created_order(self, button):
-        self.click_to_element(button)
-
     @allure.step('Скролл страницы до последнего вопроса')
     def scroll_for_question_block(self):
         last_question = self.find_element_with_wait(MainPageLocators.question_locator_for_scroll)
